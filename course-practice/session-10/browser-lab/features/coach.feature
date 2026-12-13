@@ -15,6 +15,7 @@ Feature: Check a simulated Open Shed Coach without playing a move
     When I request the "unsafe" scripted response
     Then the Coach status should be "stopped"
     And the stop reason should be "card_not_permitted"
+    And no recommended card should be displayed
     When I request the "malformed" scripted response
     Then the Coach status should be "stopped"
     And the stop reason should be "max_attempts"
